@@ -25,4 +25,5 @@ add urls to several moo2 remakes, modings and patches<br>
 <a href='http://www.spheriumnorth.com/orion-forum/nfphpbb/'>http://www.spheriumnorth.com/orion-forum/nfphpbb/</a> major site about MOO1/2/3 - active<br>
 <a href='https://code.google.com/p/moo2x/'>https://code.google.com/p/moo2x/</a> - frozen<br>
 <a href='http://mo3.fatal.ru/moo2_workshop_eng.htm'>http://mo3.fatal.ru/moo2_workshop_eng.htm</a> modding resources & translate to russian - done and frozen<br>
+<br>
 <a href='http://openmoo2.org/en/'>http://openmoo2.org/en/</a> remake on python - frozen<br>
