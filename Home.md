@@ -18,7 +18,6 @@ fork of <a href='https://code.google.com/p/moo2x/'>https://code.google.com/p/moo
 <br>
 try rebuild DirectPlay, expand resolutions and limits<br>
 <br>
-http://moo2mod.com live
 TODO:<br>
 add urls to several moo2 remakes, modings and patches<br>
 <a href='http://lordbrazen.blogspot.com/'>http://lordbrazen.blogspot.com/</a><br>
@@ -28,4 +27,4 @@ add urls to several moo2 remakes, modings and patches<br>
 <br>
 <a href='http://openmoo2.org/en/'>http://openmoo2.org/en/</a> remake on python - frozen<br>
 <br>
-<a href='http://moo2mod.com'>http://moo2mod.com</a> live
+<a href='http://moo2mod.com'>http://moo2mod.com</a> - active
